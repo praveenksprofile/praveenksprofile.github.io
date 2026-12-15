@@ -271,10 +271,27 @@ h2 {
   gap: 24px;
 }
 
+.who {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 0 0 20px;
+}
+
+.portrait {
+  width: 88px;
+  height: 88px;
+  flex: none;
+  object-fit: cover;
+  object-position: center 18%;
+  border: 0;
+  box-shadow: 8px 8px 0 var(--purple-60);
+}
+
 .pill {
   display: inline-flex;
   align-items: center;
-  margin: 0 0 16px;
+  margin: 0;
   padding: 6px 10px;
   border: 1px solid rgba(255, 255, 255, 0.55);
   background: rgba(255, 255, 255, 0.12);
@@ -678,6 +695,7 @@ h1 .accent { color: var(--blue-20); }
     background: transparent;
   }
   .hero__grid { grid-template-columns: minmax(0, 1.35fr) minmax(280px, 0.8fr); gap: 32px; align-items: start; }
+  .portrait { width: 112px; height: 112px; }
   .skill-grid { grid-template-columns: 1fr 1fr; }
   .metrics { grid-template-columns: 1fr 1fr 1fr 1fr; }
   .split { grid-template-columns: 1fr 1fr; align-items: start; }
