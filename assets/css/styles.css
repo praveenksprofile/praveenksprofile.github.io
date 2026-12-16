@@ -668,6 +668,7 @@ h1 .accent { color: var(--blue-20); }
   .stats { grid-template-columns: 1fr 1fr 1fr; }
   .flow { grid-template-columns: 1fr 1fr; }
   .flow article:last-child { grid-column: 1 / -1; }
+  .skill-wide { grid-column: 1 / -1; }
 }
 
 @media (min-width: 1056px) {
